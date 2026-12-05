@@ -2,9 +2,9 @@
 
 Offline bilingual (English / বাংলা) visitor guide to the **Sixty Dome Mosque (ষাট গম্বুজ মসজিদ)** in Bagerhat, Bangladesh — the 15th-century centrepiece of the UNESCO World Heritage Mosque City of Bagerhat. History, nearby sites, a trip-cost planner, a one-day itinerary, visitor tips, a checklist and a quiz. No account, no network, no server: everything runs in the browser and all personal data stays in `localStorage`.
 
-> Factory run **#547** — 2026-12-05, 18:00 slot. Status: **BUILT_NOT_PUBLISHED** (see below).
+> Factory run **#547** — 2026-12-05, 18:00 slot. Status: **PUBLISHED_AND_VERIFIED** (repo + live Pages site, see below).
 
-- **Live site:** https://fahad3235.github.io/sixty-dome-bd/ (pending — Pages not yet enabled)
+- **Live site:** https://fahad3235.github.io/sixty-dome-bd/ (Pages, verified 2026-12-05 ~18:52 +06 — HTTP 200, live index.html + js/data.js served)
 - **Repo:** https://github.com/fahad3235/sixty-dome-bd
 
 ## The mosque, in brief
@@ -65,4 +65,4 @@ node tests/smoke.mjs 390       # 46 headless-Chrome checks @ 390x844
 
 ## Status
 
-- **BUILT_NOT_PUBLISHED** — build + tests complete and verified locally (2026-12-05). Repo creation and push pending on the platform approval card.
+- **PUBLISHED_AND_VERIFIED** — repo public, all 10 files pushed in 4 commits and SHA-verified byte-identical (Bengali intact), Pages enabled (main/root) with a successful 42-second deploy, live site verified HTTP 200 on 2026-12-05 ~18:52 +06.
